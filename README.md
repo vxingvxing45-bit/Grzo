@@ -1,1 +1,1 @@
-https://github.com/vxingvxir/portal-sekolah
+https://github.com/Grzo/portal-sekolah
